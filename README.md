@@ -1,5 +1,11 @@
 # Golden Hour — Kitchen Perfume Inspired by J'adore
 
+[![make.fun bounty](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+[![make.fun rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/janiyabautista613/golden-hour-kitchen-perfume-dec22/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+[![make.fun reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/janiyabautista613/golden-hour-kitchen-perfume-dec22/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+
+Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e
+
 [![tests](https://github.com/janiyabautista613/golden-hour-kitchen-perfume-dec22/actions/workflows/tests.yml/badge.svg)](https://github.com/janiyabautista613/golden-hour-kitchen-perfume-dec22/actions/workflows/tests.yml)
 
 An original, beginner-friendly DIY perfume recipe for the make.fun bounty
